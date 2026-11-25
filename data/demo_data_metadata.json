@@ -96,7 +96,7 @@
   "price_field": "Close from the API's adjusted-price response",
   "processed_snapshot_sha256": "1e76b1b05666ad67a8752e346131eda9a6dbd3909ca377e3c2713999e5d6f8a9",
   "provider": "Yahoo Finance",
-  "requested_end": "2024-12-31",
+  "requested_end_exclusive": "2024-12-31",
   "requested_rows": 501,
   "requested_start": "2023-01-01",
   "source_api": "get_historical_stock_prices",

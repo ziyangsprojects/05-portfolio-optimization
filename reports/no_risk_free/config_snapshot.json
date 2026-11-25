@@ -1,0 +1,29 @@
+{
+  "annualization": 252,
+  "budget": 100000,
+  "data_metadata_file": "data/demo_data_metadata.json",
+  "end_date": "2024-12-31",
+  "estimation_window": 252,
+  "frontier_points": 20,
+  "max_weight": 0.3,
+  "min_observations": 200,
+  "output_dir": "reports/no_risk_free",
+  "price_file": "data/processed/adjusted_prices.csv",
+  "rebalance_interval": 21,
+  "risk_free_rate": null,
+  "start_date": "2023-01-01",
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "JPM",
+    "JNJ",
+    "XOM",
+    "PG",
+    "NVDA"
+  ],
+  "training_end": "2023-12-31",
+  "training_fraction": 0.7
+}

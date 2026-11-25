@@ -1,0 +1,4 @@
+strategy,expected_return,volatility,sharpe_ratio,target_return,solver_message
+Minimum variance,0.15019151873820347,0.09712413279431652,,,Optimization terminated successfully
+Maximum return,0.837576408873794,0.3038622457748302,,,Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Equal weight,0.41959696611717423,0.15239810868778522,,,Fixed weights; no solver used.

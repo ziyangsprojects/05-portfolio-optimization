@@ -1,0 +1,142 @@
+{
+  "budget_allocations": {
+    "min_variance": {
+      "budget": 100000.0,
+      "residual_cash": 999.0473175055959,
+      "whole_share_investment": 99000.9526824944
+    }
+  },
+  "data": {
+    "assets": [
+      "AAPL",
+      "MSFT",
+      "GOOGL",
+      "AMZN",
+      "META",
+      "JPM",
+      "JNJ",
+      "XOM",
+      "PG",
+      "NVDA"
+    ],
+    "first_price_date": "2023-01-03",
+    "last_price_date": "2024-12-30",
+    "price_observations": 501,
+    "provider": "Yahoo Finance",
+    "return_observations": 500
+  },
+  "estimation_diagnostics": {
+    "annualization": 252,
+    "diagonal_ridge_added": 0.0,
+    "estimation_observations": 500,
+    "largest_sample_eigenvalue": 0.396428847874072,
+    "regularization_rule": "ridge = max(0, 1e-08 * largest_eigenvalue - smallest_eigenvalue)",
+    "regularized_condition_number": 26.075965429690033,
+    "sample_condition_number": 26.075965429690033,
+    "smallest_sample_eigenvalue": 0.015202844509937072
+  },
+  "full_sample_portfolios": {
+    "equal_weight": {
+      "expected_return": 0.41959696611717423,
+      "label": "Equal weight",
+      "sharpe_ratio": null,
+      "solver_message": "Fixed weights; no solver used.",
+      "target_return": null,
+      "volatility": 0.15239810868778522,
+      "weights": {
+        "AAPL": 0.1,
+        "AMZN": 0.1,
+        "GOOGL": 0.1,
+        "JNJ": 0.1,
+        "JPM": 0.1,
+        "META": 0.1,
+        "MSFT": 0.1,
+        "NVDA": 0.1,
+        "PG": 0.1,
+        "XOM": 0.1
+      }
+    },
+    "max_return": {
+      "expected_return": 0.837576408873794,
+      "label": "Maximum return",
+      "sharpe_ratio": null,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "target_return": null,
+      "volatility": 0.3038622457748302,
+      "weights": {
+        "AAPL": 0.0,
+        "AMZN": 0.3,
+        "GOOGL": 0.10000000000000009,
+        "JNJ": 0.0,
+        "JPM": 0.0,
+        "META": 0.3,
+        "MSFT": 0.0,
+        "NVDA": 0.3,
+        "PG": 0.0,
+        "XOM": 0.0
+      }
+    },
+    "min_variance": {
+      "expected_return": 0.15019151873820347,
+      "label": "Minimum variance",
+      "sharpe_ratio": null,
+      "solver_message": "Optimization terminated successfully",
+      "target_return": null,
+      "volatility": 0.09712413279431652,
+      "weights": {
+        "AAPL": 0.08345569413642018,
+        "AMZN": 0.01708967117834711,
+        "GOOGL": 0.027938643973167882,
+        "JNJ": 0.2635804450687956,
+        "JPM": 0.05928693709814572,
+        "META": 0.0,
+        "MSFT": 0.07163938027715595,
+        "NVDA": 0.02995811468020547,
+        "PG": 0.29999999999999993,
+        "XOM": 0.1470511135877621
+      }
+    }
+  },
+  "maximum_weight": 0.3,
+  "method_notes": [
+    "Full-sample optimal weights are separate from walk-forward out-of-sample portfolios.",
+    "Expected returns are historical sample means and are especially uncertain.",
+    "The optional risk-free rate enables maximum-Sharpe optimization and Sharpe metrics.",
+    "Whole-share quantities use floor rounding, not integer optimization.",
+    "Backtests exclude transaction costs, taxes, and market impact.",
+    "Historical results are educational and are not investment advice."
+  ],
+  "out_of_sample_metrics": {
+    "equal_weight": {
+      "annualized_one_way_turnover": 1.2793350529960084,
+      "annualized_return": 0.41280947482881647,
+      "annualized_volatility": 0.14045642332848976,
+      "max_drawdown": -0.09597820333195373,
+      "observations": 251.0,
+      "rebalances": 12.0,
+      "sharpe_ratio": null,
+      "total_return": 0.41087334609317994
+    },
+    "min_variance": {
+      "annualized_one_way_turnover": 1.5705537277157045,
+      "annualized_return": 0.15243525687220383,
+      "annualized_volatility": 0.08630974824144541,
+      "max_drawdown": -0.048091414392411935,
+      "observations": 251.0,
+      "rebalances": 12.0,
+      "sharpe_ratio": null,
+      "total_return": 0.15178661240713343
+    }
+  },
+  "project": "Real-data long-only portfolio optimization",
+  "risk_free_rate": null,
+  "sample_split": {
+    "rule": "training returns on or before 2023-12-31",
+    "test_end": "2024-12-30",
+    "test_observations": 251,
+    "test_start": "2024-01-02",
+    "training_end": "2023-12-29",
+    "training_observations": 249,
+    "training_start": "2023-01-04"
+  }
+}

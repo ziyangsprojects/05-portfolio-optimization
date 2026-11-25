@@ -55,7 +55,7 @@ def main() -> None:
             "downloader": "Kimi agent-gw Yahoo Finance datasource",
             "source_api": "get_historical_stock_prices",
             "requested_start": "2023-01-01",
-            "requested_end": "2024-12-31",
+            "requested_end_exclusive": "2024-12-31",
             "interval": "1d",
             "price_field": "Close from the API's adjusted-price response",
             "adjustment_note": (
