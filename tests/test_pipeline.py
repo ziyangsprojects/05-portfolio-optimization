@@ -34,7 +34,7 @@ class PipelineTests(unittest.TestCase):
         )
 
     def test_optional_risk_free_mode_and_reproducibility(self) -> None:
-        with tempfile.TemporaryDirectory() as temporary:
+        with tempfile.TemporaryDirectory(dir=PROJECT_ROOT) as temporary:
             first = Path(temporary) / "first"
             second = Path(temporary) / "second"
             first_summary = run_pipeline(self.make_config(first, None))
@@ -68,7 +68,7 @@ class PipelineTests(unittest.TestCase):
                 self.assertGreater((first / name).stat().st_size, 10000)
 
     def test_risk_free_rate_enables_maximum_sharpe(self) -> None:
-        with tempfile.TemporaryDirectory() as temporary:
+        with tempfile.TemporaryDirectory(dir=PROJECT_ROOT) as temporary:
             output = Path(temporary) / "with_rate"
             summary = run_pipeline(self.make_config(output, 0.02))
             weights = pd.read_csv(output / "optimal_weights.csv")
