@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.coverage
+
+# Editors and operating systems
+.DS_Store
+.vscode/
+.idea/
+
+# Raw downloads and temporary files
+data/raw/
+*.tmp
+*.log
