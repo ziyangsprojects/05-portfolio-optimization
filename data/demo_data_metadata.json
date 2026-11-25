@@ -1,0 +1,158 @@
+{
+  "adjustment_note": "The export contains adjusted OHLC values and separate Dividends/Stock Splits columns, but no unadjusted Close/Adj Close pair for independent reconstruction.",
+  "common_end": "2024-12-30",
+  "common_start": "2023-01-03",
+  "complete_rows": 501,
+  "currencies": {
+    "AAPL": [
+      "USD"
+    ],
+    "AMZN": [
+      "USD"
+    ],
+    "GOOGL": [
+      "USD"
+    ],
+    "JNJ": [
+      "USD"
+    ],
+    "JPM": [
+      "USD"
+    ],
+    "META": [
+      "USD"
+    ],
+    "MSFT": [
+      "USD"
+    ],
+    "NVDA": [
+      "USD"
+    ],
+    "PG": [
+      "USD"
+    ],
+    "XOM": [
+      "USD"
+    ]
+  },
+  "downloaded_at_utc": "2026-11-25T09:11:52.362083+00:00",
+  "downloader": "Kimi agent-gw Yahoo Finance datasource",
+  "dropped_interior_dates": 0,
+  "interior_missing_fraction": 0.0,
+  "interval": "1d",
+  "overlap_rows": 501,
+  "per_ticker_original_history": {
+    "AAPL": {
+      "first_valid_date": "2023-01-03",
+      "last_valid_date": "2024-12-30",
+      "valid_observations": 501
+    },
+    "AMZN": {
+      "first_valid_date": "2023-01-03",
+      "last_valid_date": "2024-12-30",
+      "valid_observations": 501
+    },
+    "GOOGL": {
+      "first_valid_date": "2023-01-03",
+      "last_valid_date": "2024-12-30",
+      "valid_observations": 501
+    },
+    "JNJ": {
+      "first_valid_date": "2023-01-03",
+      "last_valid_date": "2024-12-30",
+      "valid_observations": 501
+    },
+    "JPM": {
+      "first_valid_date": "2023-01-03",
+      "last_valid_date": "2024-12-30",
+      "valid_observations": 501
+    },
+    "META": {
+      "first_valid_date": "2023-01-03",
+      "last_valid_date": "2024-12-30",
+      "valid_observations": 501
+    },
+    "MSFT": {
+      "first_valid_date": "2023-01-03",
+      "last_valid_date": "2024-12-30",
+      "valid_observations": 501
+    },
+    "NVDA": {
+      "first_valid_date": "2023-01-03",
+      "last_valid_date": "2024-12-30",
+      "valid_observations": 501
+    },
+    "PG": {
+      "first_valid_date": "2023-01-03",
+      "last_valid_date": "2024-12-30",
+      "valid_observations": 501
+    },
+    "XOM": {
+      "first_valid_date": "2023-01-03",
+      "last_valid_date": "2024-12-30",
+      "valid_observations": 501
+    }
+  },
+  "price_field": "Close from the API's adjusted-price response",
+  "processed_snapshot_sha256": "1e76b1b05666ad67a8752e346131eda9a6dbd3909ca377e3c2713999e5d6f8a9",
+  "provider": "Yahoo Finance",
+  "requested_end": "2024-12-31",
+  "requested_rows": 501,
+  "requested_start": "2023-01-01",
+  "source_api": "get_historical_stock_prices",
+  "source_files": {
+    "AAPL": {
+      "records": 501,
+      "sha256": "200f41768fbe7ca39f072138f53612c1e311423bda810262175d89b12206ae6f"
+    },
+    "AMZN": {
+      "records": 501,
+      "sha256": "cbe406c2b203337036b3201498bef8d1516d1c05a6dfc7ab31da89894908d080"
+    },
+    "GOOGL": {
+      "records": 501,
+      "sha256": "150e1b91c86773731c8913d64045be1179a38c9eaaf293124ffd5f6c8dc5e15a"
+    },
+    "JNJ": {
+      "records": 501,
+      "sha256": "fefba073b5c05cbe8c53a889e94ae00f0261a9c099a18510290883cf1017a033"
+    },
+    "JPM": {
+      "records": 501,
+      "sha256": "641be93459942b8c0a535ac98f4c441780ef5f08d7ae754f84bf5d1f7d6576e4"
+    },
+    "META": {
+      "records": 501,
+      "sha256": "72e702d1d052940306e7ffff322864d13735cabf069ef9c7166841109f6c488d"
+    },
+    "MSFT": {
+      "records": 501,
+      "sha256": "4d5db4c47733b7f9886f1b196746bcb6af9d97253043afc4bf2cd854f459eb82"
+    },
+    "NVDA": {
+      "records": 501,
+      "sha256": "d153f821ff30759ac754f4dc1db654031a4e307ecf9eae8e9a4acfe127c1b202"
+    },
+    "PG": {
+      "records": 501,
+      "sha256": "71faa58377e627debaab5ca4edc8650459e23043d9b0a733152039c83e06ccab"
+    },
+    "XOM": {
+      "records": 501,
+      "sha256": "a29977d1fbc4bce6d4189527451e7557f89f28d13d92394e04eb4ac7c560b954"
+    }
+  },
+  "synthetic_data": false,
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "JPM",
+    "JNJ",
+    "XOM",
+    "PG",
+    "NVDA"
+  ]
+}
